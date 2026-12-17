@@ -108,7 +108,7 @@
       "entry": "plugin.js",
       "apiVersion": 3,
       "download": "https://raw.githubusercontent.com/CeruMusic/CeruMusic-Plugin-Template/main/plugins/v3/ceru.qq-account/plugin.js",
-      "sha256": "ce9b441d7ed06ca05537c67c6b9340a44cfaa8e4714922c2f79e8cd6def8873c"
+      "sha256": "881518bf9708486c10a12159348875a645663b9d8d4ef2d6bf900909953377d2"
     },
     {
       "id": "ceru.traditional-lyrics",
